@@ -1,0 +1,83 @@
+Projet : Application de Liste de Tâches (To-Do List) – HTML, CSS, JavaScript 
+
+Objectif du projet :
+Créer une application web interactive et responsive de gestion de tâches quotidiennes, entièrement développée avec HTML, CSS et JavaScript natif (sans bibliothèques externes comme jQuery, React, etc.). L’application doit offrir une expérience utilisateur fluide, esthétique et fonctionnelle, tout en sauvegardant les données localement.
+
+🔧 Fonctionnalités obligatoires :
+1. Ajout de tâches :
+   - Un champ de saisie (input) permet à l’utilisateur d’entrer une nouvelle tâche.
+   - Un bouton "Ajouter" ou la touche "Entrée" valide l’ajout.
+   - Validation : empêcher l’ajout de tâches vides.
+
+2. Affichage des tâches :
+   - Chaque tâche apparaît dans une liste sous forme de carte ou d’élément clair.
+   - Afficher la date/heure d’ajout (optionnel mais recommandé).
+
+3. Marquer une tâche comme terminée :
+   - Cliquer sur la tâche (ou une icône ✅) la marque comme "terminée".
+   - La tâche terminée doit être visuellement différente (texte barré, opacité réduite, etc.).
+
+4. Suppression de tâches :
+   - Un bouton "Supprimer" (🗑️) à côté de chaque tâche permet de la supprimer.
+   - Animation douce lors de la suppression (fade-out ou slide-out).
+
+5. Sauvegarde locale :
+   - Toutes les tâches (y compris leur état : terminée ou non) doivent être sauvegardées dans le localStorage du navigateur.
+   - Les données persistent après le rechargement de la page.
+
+6. Filtrage des tâches :
+   - Trois boutons de filtrage :
+     • "Toutes" → affiche toutes les tâches.
+     • "Actives" → affiche uniquement les tâches non terminées.
+     • "Terminées" → affiche uniquement les tâches terminées.
+
+7. Bouton "Tout supprimer" :
+   - Supprime toutes les tâches terminées d’un seul clic.
+   - Désactivé si aucune tâche n’est terminée.
+
+🎨 Exigences de design (UI/UX) :
+- Interface moderne, épurée et intuitive.
+- Utilisation de Flexbox ou CSS Grid pour la mise en page.
+- Palette de couleurs harmonieuse (ex. : tons doux, contraste suffisant).
+- Police lisible (Google Fonts recommandé, ex. : "Poppins", "Open Sans").
+- Transitions CSS fluides (hover, suppression, changement d’état).
+- Icônes simples (peuvent être en Unicode ou en SVG intégré).
+- Design entièrement responsive :
+  • Fonctionne parfaitement sur mobile, tablette et ordinateur.
+  • Boutons suffisamment grands pour le tactile.
+
+✨ Fonctionnalités bonus (optionnelles mais appréciées) :
+- Mode sombre / mode clair (Dark Mode / Light Mode) avec bouton de basculement.
+- Compteur du nombre de tâches restantes (ex. : "3 tâches restantes").
+- Notification sonore ou visuelle lors de l’ajout d’une tâche.
+- Possibilité d’éditer une tâche existante (double-clic pour modifier).
+- Animation d’entrée lors de l’ajout d’une nouvelle tâche.
+
+
+
+🚫 Restrictions :
+- Aucune bibliothèque JavaScript externe (pas de jQuery, React, Vue, etc.).
+- Pas de backend : tout doit fonctionner côté client.
+- Pas de frameworks CSS (comme Bootstrap) — CSS pur uniquement (mais préprocesseurs comme SASS sont autorisés si compilés en CSS).
+
+📤 Livrables attendus :
+1. Fichier `index.html`
+2. Fichier `style.css`
+3. Fichier `script.js`
+4. (Optionnel) Dossier `assets/` pour les icônes SVG ou polices locales.
+
+💡 Conseils de développement :
+- Structurez votre code proprement : séparez HTML, CSS et JS.
+- Commentez votre code JavaScript pour plus de clarté.
+- Testez sur plusieurs navigateurs (Chrome, Firefox, Safari).
+- Utilisez `localStorage.setItem()` et `localStorage.getItem()` pour la persistance.
+- Gérez les erreurs (ex. : champ vide) avec des messages utilisateur clairs.
+
+🎯 Objectif pédagogique :
+Ce projet permet de maîtriser :
+- La manipulation du DOM avec JavaScript.
+- La gestion des événements (clic, clavier, etc.).
+- L’utilisation du localStorage.
+- Le CSS moderne (Flexbox/Grid, responsive design).
+- Les bonnes pratiques de développement front-end.
+Bonne chance ! 🚀
